@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" agent="LR4">
+  <diagram name="Карта сайта">
+    <mxGraphModel dx="1280" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1150" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="home" value="Главная&lt;br&gt;Категории · Сторис · Хиты&lt;br&gt;Акция · Обратная связь" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=14;spacing=8;strokeWidth=1.5;fillColor=#B7282D;strokeColor=#B7282D;fontColor=#FFFFFF;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="550" y="40" width="290" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="cat" value="Каталог&lt;br&gt;Категории и товары" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=14;spacing=8;strokeWidth=1.5;fillColor=#FFF9F0;strokeColor=#D6AB83;fontColor=#30201C;" vertex="1" parent="1">
+          <mxGeometry x="120" y="230" width="220" height="86" as="geometry" />
+        </mxCell>
+        <mxCell id="soon" value="Скоро будет&lt;br&gt;Анонс новинки" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=14;spacing=8;strokeWidth=1.5;fillColor=#FFF9F0;strokeColor=#D6AB83;fontColor=#30201C;" vertex="1" parent="1">
+          <mxGeometry x="410" y="230" width="220" height="86" as="geometry" />
+        </mxCell>
+        <mxCell id="contact" value="Контакты&lt;br&gt;Адрес · часы · связь" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=14;spacing=8;strokeWidth=1.5;fillColor=#FFF9F0;strokeColor=#D6AB83;fontColor=#30201C;" vertex="1" parent="1">
+          <mxGeometry x="700" y="230" width="220" height="86" as="geometry" />
+        </mxCell>
+        <mxCell id="team" value="Наша команда&lt;br&gt;Сотрудники" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=14;spacing=8;strokeWidth=1.5;fillColor=#FFF9F0;strokeColor=#D6AB83;fontColor=#30201C;" vertex="1" parent="1">
+          <mxGeometry x="990" y="230" width="220" height="86" as="geometry" />
+        </mxCell>
+        <mxCell id="item" value="Товар&lt;br&gt;Состав · размер · цена" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=14;spacing=8;strokeWidth=1.5;fillColor=#FFF9F0;strokeColor=#D6AB83;fontColor=#30201C;" vertex="1" parent="1">
+          <mxGeometry x="120" y="410" width="220" height="86" as="geometry" />
+        </mxCell>
+        <mxCell id="cart" value="Корзина&lt;br&gt;Состав заказа · сумма" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=14;spacing=8;strokeWidth=1.5;fillColor=#FFF9F0;strokeColor=#D6AB83;fontColor=#30201C;" vertex="1" parent="1">
+          <mxGeometry x="120" y="590" width="220" height="86" as="geometry" />
+        </mxCell>
+        <mxCell id="order" value="Оформление заказа&lt;br&gt;Контакты · адрес · оплата" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=14;spacing=8;strokeWidth=1.5;fillColor=#FFF9F0;strokeColor=#D6AB83;fontColor=#30201C;" vertex="1" parent="1">
+          <mxGeometry x="120" y="770" width="220" height="86" as="geometry" />
+        </mxCell>
+        <mxCell id="e0" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#9A6250;fontSize=11;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="home" target="cat">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#9A6250;fontSize=11;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="home" target="soon">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#9A6250;fontSize=11;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="home" target="contact">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#9A6250;fontSize=11;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="home" target="team">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#9A6250;fontSize=11;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="home" target="cart">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" value="Выбрать" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#9A6250;fontSize=11;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="cat" target="item">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" value="В корзину" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#9A6250;fontSize=11;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="item" target="cart">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" value="Оформить" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#9A6250;fontSize=11;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="cart" target="order">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Структура страниц">
+    <mxGraphModel dx="1280" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1150" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="h" value="Единая шапка&lt;br&gt;Логотип · меню · корзина" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=14;spacing=8;strokeWidth=1.5;fillColor=#B7282D;strokeColor=#B7282D;fontColor=#FFFFFF;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="530" y="40" width="320" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="p1" value="Главная&lt;br&gt;1. Слайдер категорий&lt;br&gt;2. Отзывы-сторис&lt;br&gt;3. Хиты&lt;br&gt;4. Таймер&lt;br&gt;5. Форма" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=14;spacing=8;strokeWidth=1.5;fillColor=#FFF9F0;strokeColor=#D6AB83;fontColor=#30201C;" vertex="1" parent="1">
+          <mxGeometry x="40" y="175" width="300" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="p2" value="Каталог&lt;br&gt;Фильтры/категории&lt;br&gt;Карточки товаров" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=14;spacing=8;strokeWidth=1.5;fillColor=#FFF9F0;strokeColor=#D6AB83;fontColor=#30201C;" vertex="1" parent="1">
+          <mxGeometry x="370" y="175" width="300" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="p3" value="Товар&lt;br&gt;Изображение&lt;br&gt;Описание и цена&lt;br&gt;Выбор размера&lt;br&gt;Кнопка" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=14;spacing=8;strokeWidth=1.5;fillColor=#FFF9F0;strokeColor=#D6AB83;fontColor=#30201C;" vertex="1" parent="1">
+          <mxGeometry x="700" y="175" width="300" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="p4" value="Корзина&lt;br&gt;Список&lt;br&gt;Количество&lt;br&gt;Сумма" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=14;spacing=8;strokeWidth=1.5;fillColor=#FFF9F0;strokeColor=#D6AB83;fontColor=#30201C;" vertex="1" parent="1">
+          <mxGeometry x="1030" y="175" width="300" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="p5" value="Оформление&lt;br&gt;Имя · телефон&lt;br&gt;Адрес · оплата&lt;br&gt;Подтверждение" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=14;spacing=8;strokeWidth=1.5;fillColor=#FFF9F0;strokeColor=#D6AB83;fontColor=#30201C;" vertex="1" parent="1">
+          <mxGeometry x="40" y="475" width="300" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="p6" value="Скоро будет&lt;br&gt;Анонс · дата" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=14;spacing=8;strokeWidth=1.5;fillColor=#FFF9F0;strokeColor=#D6AB83;fontColor=#30201C;" vertex="1" parent="1">
+          <mxGeometry x="370" y="475" width="300" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="p7" value="Контакты&lt;br&gt;Адрес · время · телефон&lt;br&gt;Карта-схема" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=14;spacing=8;strokeWidth=1.5;fillColor=#FFF9F0;strokeColor=#D6AB83;fontColor=#30201C;" vertex="1" parent="1">
+          <mxGeometry x="700" y="475" width="300" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="p8" value="Наша команда&lt;br&gt;Фото/иллюстрации · роли" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=14;spacing=8;strokeWidth=1.5;fillColor=#FFF9F0;strokeColor=#D6AB83;fontColor=#30201C;" vertex="1" parent="1">
+          <mxGeometry x="1030" y="475" width="300" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="f" value="Единая нижняя навигация" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=14;spacing=8;strokeWidth=1.5;fillColor=#B7282D;strokeColor=#B7282D;fontColor=#FFFFFF;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="530" y="805" width="320" height="70" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

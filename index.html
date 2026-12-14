@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#B92C32">
+    <meta name="description" content="Круг — учебное PWA-приложение для заказа пиццы.">
+    <title>Главная — Круг</title>
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="icon" href="images/icon-192.png">
+    <link rel="apple-touch-icon" href="images/icon-192.png">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/products.js" defer></script>
+    <script src="js/app.js" defer></script>
+  </head>
+  <body>
+    <header class="header">
+      <div class="header__inner">
+        <a class="brand" href="index.html">
+          <img src="images/icon-192.png" alt="">
+          <span>КРУГ<span class="brand__sub">ПИЦЦА &amp; ЛЮДИ</span>
+          </span>
+        </a>
+        <nav class="header__navigation" aria-label="Разделы сайта">
+          <a class="header__link" href="catalog.html">Меню</a>
+          <a class="header__link" href="soon.html">Скоро будет</a>
+          <a class="header__link" href="team.html">Команда</a>
+          <a class="header__link" href="contacts.html">Контакты</a>
+        </nav>
+        <details class="header__menu">
+          <summary class="header__menu-button" aria-label="Открыть меню">
+            <svg class="icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 6h16M4 12h16M4 18h16"></path>
+            </svg>
+          </summary>
+          <div class="header__dropdown">
+            <a class="header__link" href="catalog.html">Меню</a>
+            <a class="header__link" href="soon.html">Скоро будет</a>
+            <a class="header__link" href="team.html">Команда</a>
+            <a class="header__link" href="contacts.html">Контакты</a>
+          </div>
+        </details>
+        <a class="header__cart" href="cart.html" aria-label="Корзина">
+          <svg class="icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 4h2l3 12h11l3-9H6"></path>
+            <circle cx="9" cy="20" r="1"></circle>
+            <circle cx="18" cy="20" r="1"></circle>
+          </svg>
+          <span data-cart-count>0</span>
+        </a>
+      </div>
+    </header>
+    <section class="install" id="install-banner" hidden aria-label="Установить приложение">
+      <div class="install__inner">
+        <img class="install__icon" src="images/icon-192.png" alt="">
+        <div>
+          <strong>Круг — всегда под рукой</strong>
+          <p>Установите приложение и открывайте меню даже без интернета.</p>
+        </div>
+        <button class="button" id="install-button" type="button">Установить</button>
+        <button class="install__close" id="install-dismiss" type="button" aria-label="Закрыть">×</button>
+        <p class="install__hint" id="install-hint" hidden></p>
+      </div>
+    </section>
+    <main class="page">
+      <section class="hero">
+        <div class="hero__copy">
+          <span class="eyebrow">СВЕЖАЯ ИЗ ПЕЧИ · КАЖДЫЙ ДЕНЬ</span>
+          <h1>Соберёмся<br>за пиццей!</h1>
+          <p>Румяное тесто, сочная начинка и доставка на ваш адрес.</p>
+          <a class="button button--light" href="catalog.html">Выбрать пиццу →</a>
+        </div>
+        <img class="hero__pizza" src="images/pepperoni.svg" alt="Пицца Пепперони">
+      </section>
+      <section class="section" aria-label="Категории">
+        <div class="section__heading">
+          <h2>Что закажем?</h2>
+          <span class="section__hint">Листайте →</span>
+        </div>
+        <div class="category-slider">
+          <a class="category-slider__card" href="catalog.html#pizza">
+            <span class="category-slider__copy">
+              <strong>Пицца</strong>
+              <span>6 любимых вкусов</span>
+            </span>
+            <img src="images/pepperoni.svg" alt="">
+          </a>
+          <a class="category-slider__card" href="catalog.html#snacks">
+            <span class="category-slider__copy">
+              <strong>Закуски</strong>
+              <span>Горячие и хрустящие</span>
+            </span>
+            <img src="images/snack.svg" alt="">
+          </a>
+          <a class="category-slider__card" href="catalog.html#drinks">
+            <span class="category-slider__copy">
+              <strong>Напитки</strong>
+              <span>Освежиться</span>
+            </span>
+            <img src="images/drink.svg" alt="">
+          </a>
+          <a class="category-slider__card" href="catalog.html#desserts">
+            <span class="category-slider__copy">
+              <strong>Десерты</strong>
+              <span>Сладкий финал</span>
+            </span>
+            <img src="images/dessert.svg" alt="">
+          </a>
+        </div>
+      </section>
+      <section class="section" id="reviews">
+        <div class="section__heading">
+          <h2>Отзывы наших гостей</h2>
+          <span class="section__hint">Сторис</span>
+        </div>
+        <div class="stories">
+          <a class="stories__item" href="#story-0">
+            <img src="images/anna.svg" alt="">
+            <span>Анна</span>
+          </a>
+          <a class="stories__item" href="#story-1">
+            <img src="images/maksim.svg" alt="">
+            <span>Максим</span>
+          </a>
+          <a class="stories__item" href="#story-2">
+            <img src="images/olga.svg" alt="">
+            <span>Ольга</span>
+          </a>
+        </div>
+        <div class="story-modal" id="story-0">
+          <a class="story-modal__backdrop" href="#reviews" aria-label="Закрыть сторис"></a>
+          <article class="story-modal__card">
+            <a class="story-modal__close" href="#reviews">×</a>
+            <div class="story-modal__progress">
+</div>
+            <img src="images/anna.svg" alt="Анна">
+            <span class="story-modal__stars">★★★★★</span>
+            <h2>Анна</h2>
+            <p>«Пицца приехала горячей, тесто хрустящее!»</p>
+            <div class="story-modal__controls">
+              <a href="#story-2">‹ Назад</a>
+              <a href="#story-1">Далее ›</a>
+            </div>
+          </article>
+        </div>
+        <div class="story-modal" id="story-1">
+          <a class="story-modal__backdrop" href="#reviews" aria-label="Закрыть сторис"></a>
+          <article class="story-modal__card">
+            <a class="story-modal__close" href="#reviews">×</a>
+            <div class="story-modal__progress">
+</div>
+            <img src="images/maksim.svg" alt="Максим">
+            <span class="story-modal__stars">★★★★★</span>
+            <h2>Максим</h2>
+            <p>«Четыре сыра — мой фаворит.»</p>
+            <div class="story-modal__controls">
+              <a href="#story-0">‹ Назад</a>
+              <a href="#story-2">Далее ›</a>
+            </div>
+          </article>
+        </div>
+        <div class="story-modal" id="story-2">
+          <a class="story-modal__backdrop" href="#reviews" aria-label="Закрыть сторис"></a>
+          <article class="story-modal__card">
+            <a class="story-modal__close" href="#reviews">×</a>
+            <div class="story-modal__progress">
+</div>
+            <img src="images/olga.svg" alt="Ольга">
+            <span class="story-modal__stars">★★★★★</span>
+            <h2>Ольга</h2>
+            <p>«Быстро и вкусно, дети довольны.»</p>
+            <div class="story-modal__controls">
+              <a href="#story-1">‹ Назад</a>
+              <a href="#story-0">Далее ›</a>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="section">
+        <div class="section__heading">
+          <h2>Хиты меню</h2>
+          <a class="text-link" href="catalog.html">Всё меню →</a>
+        </div>
+        <div class="product-grid">
+          <article class="product-card">
+            <a class="product-card__image" href="product-pepperoni.html">
+              <img src="images/pepperoni.svg" alt="Пепперони">
+              <span class="product-card__tag">Острая</span>
+            </a>
+            <div class="product-card__body">
+              <a href="product-pepperoni.html">
+                <h3>Пепперони</h3>
+              </a>
+              <p>Пикантная пепперони, моцарелла и томатный соус.</p>
+              <div class="product-card__bottom">
+                <strong>590 ₽</strong>
+                <button class="button button--small" type="button" data-add="pepperoni">В корзину</button>
+              </div>
+            </div>
+          </article>
+          <article class="product-card">
+            <a class="product-card__image" href="product-margherita.html">
+              <img src="images/margherita.svg" alt="Маргарита">
+              <span class="product-card__tag">Классика</span>
+            </a>
+            <div class="product-card__body">
+              <a href="product-margherita.html">
+                <h3>Маргарита</h3>
+              </a>
+              <p>Томаты, моцарелла, базилик и фирменный соус.</p>
+              <div class="product-card__bottom">
+                <strong>449 ₽</strong>
+                <button class="button button--small" type="button" data-add="margherita">В корзину</button>
+              </div>
+            </div>
+          </article>
+          <article class="product-card">
+            <a class="product-card__image" href="product-four-cheese.html">
+              <img src="images/four-cheese.svg" alt="Четыре сыра">
+              <span class="product-card__tag">Сырная</span>
+            </a>
+            <div class="product-card__body">
+              <a href="product-four-cheese.html">
+                <h3>Четыре сыра</h3>
+              </a>
+              <p>Моцарелла, чеддер, пармезан и дорблю.</p>
+              <div class="product-card__bottom">
+                <strong>649 ₽</strong>
+                <button class="button button--small" type="button" data-add="four-cheese">В корзину</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="promo">
+        <div>
+          <span class="eyebrow">АКЦИЯ</span>
+          <h2>Время делиться</h2>
+          <p>Успейте заказать набор пицц до завершения акции.</p>
+          <a class="button button--light" href="catalog.html">К меню</a>
+        </div>
+        <div class="countdown" data-countdown aria-label="До окончания акции">
+          <div class="countdown__item">
+            <strong data-hours>24</strong>
+            <span>час</span>
+          </div>
+          <div class="countdown__item">
+            <strong data-minutes>00</strong>
+            <span>мин</span>
+          </div>
+          <div class="countdown__item">
+            <strong data-seconds>00</strong>
+            <span>сек</span>
+          </div>
+        </div>
+      </section>
+      <section class="section section--panel" id="feedback">
+        <div class="section__heading">
+          <div>
+            <h2>Напишите нам</h2>
+            <p>Что понравилось? Что сделать лучше?</p>
+          </div>
+        </div>
+        <form class="form" data-demo-form="Спасибо за обратную связь! Сообщение принято в учебном режиме.">
+          <div class="form__row">
+            <label class="form__field">Имя<input name="name" required placeholder="Ваше имя" autocomplete="name">
+            </label>
+            <label class="form__field">Электронная почта<input name="email" type="email" required placeholder="mail@example.com" autocomplete="email">
+            </label>
+          </div>
+          <label class="form__field">Сообщение<textarea name="message" required rows="4" placeholder="Расскажите нам"></textarea>
+          </label>
+          <button class="button" type="submit">Отправить</button>
+          <p class="form__result" role="status"></p>
+        </form>
+      </section>
+    </main>
+    <footer class="footer">
+      <div>
+        <strong>КРУГ</strong> · Пицца и люди</div>
+      <div class="footer__links">
+        <a href="soon.html">Скоро будет</a>
+        <a href="contacts.html">Контакты</a>
+        <a href="team.html">Наша команда</a>
+      </div>
+      <p>Учебный проект · Лабораторная работа №4 · Вариант 7</p>
+    </footer>
+    <nav class="navigation" aria-label="Нижняя навигация">
+      <a class="navigation__link navigation__link--active" href="index.html">
+        <svg class="icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m3 10 9-7 9 7v10H15v-6H9v6H3z"></path>
+        </svg>
+        <span>Главная</span>
+      </a>
+      <a class="navigation__link" href="catalog.html">
+        <svg class="icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+          <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+          <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+          <rect x="14" y="14" width="7" height="7" rx="1"></rect>
+        </svg>
+        <span>Меню</span>
+      </a>
+      <a class="navigation__link" href="cart.html">
+        <svg class="icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M3 4h2l3 12h11l3-9H6"></path>
+          <circle cx="9" cy="20" r="1"></circle>
+          <circle cx="18" cy="20" r="1"></circle>
+        </svg>
+        <span>Корзина</span>
+        <span class="navigation__count" data-cart-count>0</span>
+      </a>
+      <a class="navigation__link" href="contacts.html">
+        <svg class="icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M5 3h4l2 5-3 2a15 15 0 0 0 6 6l2-3 5 2v4c-1 6-18-1-18-14z"></path>
+        </svg>
+        <span>Контакты</span>
+      </a>
+    </nav>
+    <div class="toast" role="status" data-toast hidden>
+</div>
+  </body>
+</html>

@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#B92C32">
+    <meta name="description" content="Круг — учебное PWA-приложение для заказа пиццы.">
+    <title>Меню — Круг</title>
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="icon" href="images/icon-192.png">
+    <link rel="apple-touch-icon" href="images/icon-192.png">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/products.js" defer></script>
+    <script src="js/app.js" defer></script>
+  </head>
+  <body>
+    <header class="header">
+      <div class="header__inner">
+        <a class="brand" href="index.html">
+          <img src="images/icon-192.png" alt="">
+          <span>КРУГ<span class="brand__sub">ПИЦЦА &amp; ЛЮДИ</span>
+          </span>
+        </a>
+        <nav class="header__navigation" aria-label="Разделы сайта">
+          <a class="header__link" href="catalog.html">Меню</a>
+          <a class="header__link" href="soon.html">Скоро будет</a>
+          <a class="header__link" href="team.html">Команда</a>
+          <a class="header__link" href="contacts.html">Контакты</a>
+        </nav>
+        <details class="header__menu">
+          <summary class="header__menu-button" aria-label="Открыть меню">
+            <svg class="icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 6h16M4 12h16M4 18h16"></path>
+            </svg>
+          </summary>
+          <div class="header__dropdown">
+            <a class="header__link" href="catalog.html">Меню</a>
+            <a class="header__link" href="soon.html">Скоро будет</a>
+            <a class="header__link" href="team.html">Команда</a>
+            <a class="header__link" href="contacts.html">Контакты</a>
+          </div>
+        </details>
+        <a class="header__cart" href="cart.html" aria-label="Корзина">
+          <svg class="icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 4h2l3 12h11l3-9H6"></path>
+            <circle cx="9" cy="20" r="1"></circle>
+            <circle cx="18" cy="20" r="1"></circle>
+          </svg>
+          <span data-cart-count>0</span>
+        </a>
+      </div>
+    </header>
+    <main class="page">
+      <div class="page-heading">
+        <h1>Меню</h1>
+        <p>Выбирайте по настроению. Всё приготовим свежим.</p>
+      </div>
+      <nav class="chips" aria-label="Категории меню">
+        <a class="chips__item" href="#pizza">Пицца</a>
+        <a class="chips__item" href="#snacks">Закуски</a>
+        <a class="chips__item" href="#drinks">Напитки</a>
+        <a class="chips__item" href="#desserts">Десерты</a>
+      </nav>
+      <section class="section" id="pizza">
+        <div class="section__heading">
+          <h2>Пицца</h2>
+        </div>
+        <div class="product-grid">
+          <article class="product-card">
+            <a class="product-card__image" href="product-pepperoni.html">
+              <img src="images/pepperoni.svg" alt="Пепперони">
+              <span class="product-card__tag">Острая</span>
+            </a>
+            <div class="product-card__body">
+              <a href="product-pepperoni.html">
+                <h3>Пепперони</h3>
+              </a>
+              <p>Пикантная пепперони, моцарелла и томатный соус.</p>
+              <div class="product-card__bottom">
+                <strong>590 ₽</strong>
+                <button class="button button--small" type="button" data-add="pepperoni">В корзину</button>
+              </div>
+            </div>
+          </article>
+          <article class="product-card">
+            <a class="product-card__image" href="product-margherita.html">
+              <img src="images/margherita.svg" alt="Маргарита">
+              <span class="product-card__tag">Классика</span>
+            </a>
+            <div class="product-card__body">
+              <a href="product-margherita.html">
+                <h3>Маргарита</h3>
+              </a>
+              <p>Томаты, моцарелла, базилик и фирменный соус.</p>
+              <div class="product-card__bottom">
+                <strong>449 ₽</strong>
+                <button class="button button--small" type="button" data-add="margherita">В корзину</button>
+              </div>
+            </div>
+          </article>
+          <article class="product-card">
+            <a class="product-card__image" href="product-four-cheese.html">
+              <img src="images/four-cheese.svg" alt="Четыре сыра">
+              <span class="product-card__tag">Сырная</span>
+            </a>
+            <div class="product-card__body">
+              <a href="product-four-cheese.html">
+                <h3>Четыре сыра</h3>
+              </a>
+              <p>Моцарелла, чеддер, пармезан и дорблю.</p>
+              <div class="product-card__bottom">
+                <strong>649 ₽</strong>
+                <button class="button button--small" type="button" data-add="four-cheese">В корзину</button>
+              </div>
+            </div>
+          </article>
+          <article class="product-card">
+            <a class="product-card__image" href="product-mushroom.html">
+              <img src="images/mushroom.svg" alt="Грибная">
+              <span class="product-card__tag">Классика</span>
+            </a>
+            <div class="product-card__body">
+              <a href="product-mushroom.html">
+                <h3>Грибная</h3>
+              </a>
+              <p>Шампиньоны, сливочный соус, моцарелла и зелень.</p>
+              <div class="product-card__bottom">
+                <strong>549 ₽</strong>
+                <button class="button button--small" type="button" data-add="mushroom">В корзину</button>
+              </div>
+            </div>
+          </article>
+          <article class="product-card">
+            <a class="product-card__image" href="product-meat.html">
+              <img src="images/meat.svg" alt="Мясная">
+              <span class="product-card__tag">Хит</span>
+            </a>
+            <div class="product-card__body">
+              <a href="product-meat.html">
+                <h3>Мясная</h3>
+              </a>
+              <p>Ветчина, пепперони, курица и томатный соус.</p>
+              <div class="product-card__bottom">
+                <strong>699 ₽</strong>
+                <button class="button button--small" type="button" data-add="meat">В корзину</button>
+              </div>
+            </div>
+          </article>
+          <article class="product-card">
+            <a class="product-card__image" href="product-garden.html">
+              <img src="images/garden.svg" alt="Овощная">
+              <span class="product-card__tag">Без мяса</span>
+            </a>
+            <div class="product-card__body">
+              <a href="product-garden.html">
+                <h3>Овощная</h3>
+              </a>
+              <p>Томаты, перец, зелень и моцарелла.</p>
+              <div class="product-card__bottom">
+                <strong>529 ₽</strong>
+                <button class="button button--small" type="button" data-add="garden">В корзину</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="section" id="snacks">
+        <div class="section__heading">
+          <h2>Закуски</h2>
+        </div>
+        <div class="product-grid">
+          <article class="product-card">
+            <a class="product-card__image" href="product-snack.html">
+              <img src="images/snack.svg" alt="Сырные палочки">
+              <span class="product-card__tag">Закуска</span>
+            </a>
+            <div class="product-card__body">
+              <a href="product-snack.html">
+                <h3>Сырные палочки</h3>
+              </a>
+              <p>Хрустящие палочки с сыром и томатным дипом.</p>
+              <div class="product-card__bottom">
+                <strong>259 ₽</strong>
+                <button class="button button--small" type="button" data-add="snack">В корзину</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="section" id="drinks">
+        <div class="section__heading">
+          <h2>Напитки</h2>
+        </div>
+        <div class="product-grid">
+          <article class="product-card">
+            <a class="product-card__image" href="product-drink.html">
+              <img src="images/drink.svg" alt="Ягодный морс">
+              <span class="product-card__tag">Напиток</span>
+            </a>
+            <div class="product-card__body">
+              <a href="product-drink.html">
+                <h3>Ягодный морс</h3>
+              </a>
+              <p>Освежающий морс из лесных ягод, 0,4 л.</p>
+              <div class="product-card__bottom">
+                <strong>149 ₽</strong>
+                <button class="button button--small" type="button" data-add="drink">В корзину</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="section" id="desserts">
+        <div class="section__heading">
+          <h2>Десерты</h2>
+        </div>
+        <div class="product-grid">
+          <article class="product-card">
+            <a class="product-card__image" href="product-dessert.html">
+              <img src="images/dessert.svg" alt="Чизкейк">
+              <span class="product-card__tag">Десерт</span>
+            </a>
+            <div class="product-card__body">
+              <a href="product-dessert.html">
+                <h3>Чизкейк</h3>
+              </a>
+              <p>Нежный сливочный десерт с ягодами.</p>
+              <div class="product-card__bottom">
+                <strong>239 ₽</strong>
+                <button class="button button--small" type="button" data-add="dessert">В корзину</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div>
+        <strong>КРУГ</strong> · Пицца и люди</div>
+      <div class="footer__links">
+        <a href="soon.html">Скоро будет</a>
+        <a href="contacts.html">Контакты</a>
+        <a href="team.html">Наша команда</a>
+      </div>
+      <p>Учебный проект · Лабораторная работа №4 · Вариант 7</p>
+    </footer>
+    <nav class="navigation" aria-label="Нижняя навигация">
+      <a class="navigation__link" href="index.html">
+        <svg class="icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m3 10 9-7 9 7v10H15v-6H9v6H3z"></path>
+        </svg>
+        <span>Главная</span>
+      </a>
+      <a class="navigation__link navigation__link--active" href="catalog.html">
+        <svg class="icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+          <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+          <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+          <rect x="14" y="14" width="7" height="7" rx="1"></rect>
+        </svg>
+        <span>Меню</span>
+      </a>
+      <a class="navigation__link" href="cart.html">
+        <svg class="icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M3 4h2l3 12h11l3-9H6"></path>
+          <circle cx="9" cy="20" r="1"></circle>
+          <circle cx="18" cy="20" r="1"></circle>
+        </svg>
+        <span>Корзина</span>
+        <span class="navigation__count" data-cart-count>0</span>
+      </a>
+      <a class="navigation__link" href="contacts.html">
+        <svg class="icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M5 3h4l2 5-3 2a15 15 0 0 0 6 6l2-3 5 2v4c-1 6-18-1-18-14z"></path>
+        </svg>
+        <span>Контакты</span>
+      </a>
+    </nav>
+    <div class="toast" role="status" data-toast hidden>
+</div>
+  </body>
+</html>
